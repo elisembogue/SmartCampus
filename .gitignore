@@ -1,0 +1,45 @@
+
+# Dépendances Node.js
+node_modules/
+**/node_modules/
+
+# Fichiers compilés
+dist/
+**/dist/
+build/
+coverage/
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Fichiers temporaires
+.tmp/
+.temp/
+.cache/
+
+# Configuration des éditeurs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Système d'exploitation
+.DS_Store
+Thumbs.db
+
+# Fichiers générés par TypeScript
+*.tsbuildinfo
+
+# Données persistantes Docker locales
+postgres-data/
+keycloak-data/
+
